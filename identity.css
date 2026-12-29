@@ -1,0 +1,45 @@
+.showcase h1 {font:700 clamp(30px,3.6vw,52px)/1.22 Georgia,"Times New Roman",serif;letter-spacing:-.035em;text-wrap:balance}
+.showcase h1 em {display:inline-block;-webkit-text-stroke:1.1px #bb771b;color:#bb771b;transition:transform .36s,-webkit-text-fill-color .36s}
+.showcase h1:hover em,.showcase h1:active em {-webkit-text-fill-color:#c38025;transform:translateY(-4px)}
+#models .hero-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:385px}
+#models .hero-actions a {display:flex;align-items:center;justify-content:space-between;gap:5px;height:52px;box-sizing:border-box;padding:0 16px;border-radius:12px;text-decoration:none;border:1px solid var(--line);font:600 14px var(--sans);background:var(--paper-bright);color:var(--navy);box-shadow:0 4px 12px #0f20300a;transition:transform .2s,box-shadow .2s}
+#models .hero-actions a:first-child {background:var(--navy);color:var(--paper);border-color:var(--navy)}
+#models .hero-actions svg {width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;transition:transform .24s}
+#models .hero-actions a:hover {transform:translateY(-2px);box-shadow:0 8px 18px #0f20301a}
+#models .hero-actions a:first-child:hover svg {transform:translateY(3px)}
+#models .hero-actions a:last-child:hover svg {transform:translate(2px,-2px)}
+#models .hero-actions a:active {transform:translateY(1px)}
+.role-view {position:relative;aspect-ratio:16/9;background:radial-gradient(ellipse at center,var(--paper-bright),var(--paper))}
+.role-view canvas,.role-view .manuscript {position:absolute;inset:0;display:block;width:100%;height:100%;background:none}
+.role-view [hidden]{display:none}
+.role-view .role-plot {cursor:grab;touch-action:none}
+.role-view .role-plot:active {cursor:grabbing}
+.readout {position:absolute;top:7px;left:9px;font:13px var(--mono);color:var(--navy);background:rgba(var(--wash),.9);padding:5px;pointer-events:none}
+.readout:empty {display:none}
+.role-controls {display:flex;align-items:center;gap:6px;justify-content:center;border-top:1px solid var(--line);padding:8px}
+.role-controls label {display:flex;align-items:center;gap:9px;flex:1;min-width:0;white-space:nowrap;font:14px var(--sans);color:var(--muted)}
+.role-controls input {flex:1;min-width:0;accent-color:var(--navy)}
+.role-controls button,.role-controls select {border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:var(--paper);color:var(--navy);font:14px var(--sans)}
+.role-controls [aria-pressed=true] {background:var(--navy);color:var(--paper)}
+.role-view .manuscript {perspective:700px;touch-action:pan-y;cursor:grab;user-select:none;min-height:248px;position:relative;display:grid;place-items:center}
+.role-view:has(.manuscript:not([hidden])) {aspect-ratio:auto}
+.manuscript article,.manuscript::before,.manuscript::after {width:78%;box-sizing:border-box;background:var(--paper-bright);border:1px solid var(--line);box-shadow:0 9px 19px #192e541a;border-radius:7px;padding:15px;transition:transform .3s}
+.manuscript article {z-index:2;position:relative;margin:19px 0}
+.manuscript::before,.manuscript::after {content:"";height:80%;position:absolute;transform:rotate(-5deg)}
+.manuscript::after {transform:rotate(4deg)}
+.manuscript:hover::before {transform:translateX(-14px) rotate(-8deg)}
+.manuscript:hover::after {transform:translateX(14px) rotate(8deg)}
+.manuscript h4 {margin:7px 0;font:600 18px var(--sans)}
+.manuscript article p {margin:4px 0;font:13px/1.6 var(--sans)}
+.manuscript b {display:block;font:italic 14px Georgia,var(--sans);color:var(--navy);background:var(--paper);padding:6px}
+.miniYield {height:43px;display:flex;align-items:flex-end;gap:4px;margin:9px 0 0}
+.miniYield i {background:var(--sage);flex:1;animation:growbar .55s both;transform-origin:bottom}
+.miniYield i:nth-child(7){background:var(--orange)}
+@keyframes growbar {from{transform:scaleY(0)}}
+.profile canvas {touch-action:pan-y;cursor:grab}
+@media(max-width:850px){.showcase h1{font-size:clamp(19px,4.95vw,36px);letter-spacing:-.04em}.showcase h1 em{-webkit-text-stroke:.8px #bb771b}}
+@media(max-width:480px){#models .hero-actions a {height:46px;font-size:13px;padding:0 10px}.role-controls button{padding:9px;font-size:12px}.manuscript article{width:86%}}
+@media(prefers-reduced-motion:reduce){.showcase h1:hover em,.manuscript:hover::after,.manuscript:hover::before,#models .hero-actions a:hover {transform:none}}
+
+.role-view [hidden]{display:none!important}
+.role-view .readout:empty{padding:0}

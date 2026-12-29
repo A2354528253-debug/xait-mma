@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="数学建模协会互动实验室，探索回归、聚类、优化、图论与随机模拟。">
+  <title>模型实验室 · 数学建模协会</title><script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="upgrade.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body class="resources-page">
+  <canvas class="motion-field" aria-hidden="true"></canvas>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∑</span><span class="brand-copy"><strong>数学<em>建模</em>协会</strong></span></a><nav class="desktop-nav" aria-label="主导航"><a href="index.html#about">关于协会</a><a href="index.html#method">建模路径</a><a href="index.html#practice">实践与竞赛</a><a href="faculty.html">指导老师</a><a href="training.html">资料库</a><a aria-current="page" href="lab.html">模型实验室</a></nav><details class="mobile-menu"><summary aria-label="打开导航菜单">☰</summary><nav aria-label="移动端主导航"><a href="index.html#about">关于协会</a><a href="index.html#method">建模路径</a><a href="index.html#practice">实践与竞赛</a><a href="faculty.html">指导老师</a><a href="training.html">资料库</a><a href="lab.html">模型实验室</a></nav></details><select class="appearance" aria-label="外观主题" title="外观主题"><option value="auto">系统</option><option value="light">浅色</option><option value="dark">深色</option></select><button class="motion-toggle" type="button" aria-pressed="true" aria-label="关闭背景动效"><span>动效</span><b class="motion-toggle-state">ON</b></button><a class="nav-join" href="index.html#join">联系协会 <span>↗</span></a></header>
+  <nav class="dock" aria-label="快捷导航"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 11L12 3L22 11M5 9V21H19V9"/></svg>首页</a><a href="training.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 6Q8 3 2 5V20Q8 18 12 21Q16 18 22 20V5Q16 3 12 6V21"/></svg>资料库</a><a href="index.html#start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 19L6 14L17 3L21 7L10 18Z M14 6L18 10 M3 22H21"/></svg>练习</a><a href="faculty.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3A4 4 0 1 0 12.01 3M4 21Q4 14 12 14T20 21"/></svg>指导老师</a><a href="lab.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3H16M10 3V10L4 20H20L14 10V3M8 15H16"/></svg>实验室</a></nav>
+  <main id="lab">
+    <div class="labTitle"><h1>模型实验室</h1><span>MODEL LAB　/　01 — 06</span></div>
+    <div class="workbench">
+      <nav id="catalog" aria-label="选择模型"></nav>
+      <section class="board">
+        <div class="labHeading"><div><small id="category"></small><h2 id="modelTitle"></h2></div>
+          <div class="exports"><button id="png">PNG ↓</button><button id="svg">SVG ↓</button></div>
+        </div>
+        <div class="viewport"><svg id="chart" viewBox="0 0 640 338" role="img"></svg><span id="probe" hidden></span></div>
+        <div id="stats"></div>
+        <p id="tip"></p>
+        <div id="params"></div>
+        <div class="actions">
+          <button id="run">▶ 运行</button><button id="step">单步</button><button id="reset">重置</button>
+          <button id="upload">导入 CSV</button><input hidden type="file" accept=".csv,text/csv" id="csv">
+          <span id="state" role="status"></span>
+        </div>
+      </section>
+      <section class="notes">
+        <div id="tabs"><button>原理与公式</button><button>Python</button><button>MATLAB</button></div>
+        <article id="theory"><p id="explainLab"></p><div id="math"></div><div id="keys"></div><p id="use"></p></article>
+        <div id="source" hidden><div class="actions"><button id="copy">复制代码</button><button id="download">下载代码 ↓</button></div><pre><code></code></pre></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">∑ <span>数学建模协会</span></a><a href="faculty.html">指导老师</a><span>MODEL · THINK · SOLVE</span><a href="mailto:A3297737928@163.com">A3297737928@163.com</a><span>© 2026</span></footer>
+  <script defer src="motion.js"></script>
+  <script defer src="assets/katex/katex.min.js"></script>
+  <script defer src="examples.js"></script>
+  <script defer src="lab.js"></script>
+</body>
+</html>
