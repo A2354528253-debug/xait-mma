@@ -37,3 +37,9 @@
 
 
 
+
+## 模型实验室
+
+入口为 lab.html。lab.js 负责计算、交互与本地文件导出，lab.css 负责布局。examples.js 包含 Python 和 MATLAB 独立演示脚本，使用示例数据与默认函数。Python 示例使用 Python 3.8+ 和 NumPy。发布时保留 assets/katex 及其中的字体和许可证。CSV 数据仅在浏览器内处理。三维图采用正交投影，高度作对数压缩，数值栏显示原始函数值。
+
+首页团队演示依赖 roles.js 与 assets/three，WebGL 不可用时显示投影线框。首页与教师页共用 identity.css，教师粒子与抽卡逻辑在 studio.js。部署时保留上述文件及 Three.js 许可证。

@@ -2,20 +2,11 @@
 
 templates/
   数学建模论文模板.docx
-  matlab/                    MATLAB 论文模板（收到后放入）
+  不超过 1MB 的小型资料放在此处，通过网页内相对路径下载
 
-ncmc/                        全国大学生数学建模竞赛
-  problems/                  历年真题，建议命名 CUMCM年份.zip
-  papers/                    优秀论文，建议命名 CUMCM年份-优秀论文.zip
+大于 1MB 的资料（历年真题、优秀论文压缩包等）不放入本目录，
+统一通过 GitHub Releases 发行，网站链接写在 training.js 的 release 常量与 files 映射中
 
-mathcup/                     “华数杯”大学生数学建模竞赛
-  problems/                  历年真题，建议命名 MathCup年份.zip
-  papers/                    优秀论文，建议命名 MathCup年份-优秀论文.zip
-
-shuwei/                      数维杯大学生数学建模竞赛
-  problems/                  历年真题，建议命名 ShuWeiCup年份.zip
-  papers/                    优秀论文，建议命名 ShuWeiCup年份-优秀论文.zip
-
-training/                    其他公开培训资料
-
-添加资料后，请在 training.html 中给对应赛事、资料类型和年份添加下载入口
+当前发行版本 cumcm-problems
+  历年真题    CUMCM年份.zip    2020 - 2025
+  优秀论文    年份.zip         2020 - 2024

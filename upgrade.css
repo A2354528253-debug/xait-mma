@@ -1,0 +1,128 @@
+
+:root {
+  --sans:"Microsoft YaHei","PingFang SC",sans-serif;
+  --mono:Consolas,monospace;
+  --muted:#676257;
+  --wash:251,249,243;
+  --base:246,243,235;
+  --grid:#d9d3c8;
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --paper:#111c29; --paper-bright:#192939; --ink:#eff1ec; --muted:#b0bdca;
+  --line:#38495b; --orange:#ffb36d; --sage:#88c8ee; --grid:#435466;
+  --base:17,28,41; --wash:25,41,57;
+}
+[data-theme=dark] .practice-section {background:#09121e;color:var(--ink)}
+[data-theme=dark] .download-button,[data-theme=dark] .download-link {color:#111c29;background:var(--orange)}
+.site-header {z-index:10;gap:10px}
+.desktop-nav {gap:clamp(14px,1.8vw,30px)}
+.desktop-nav a,.nav-join,.mobile-menu nav a {font-size:14px}
+.appearance,.filters input,.filters select,.filters button,.graph-paper select {
+  font:14px var(--sans);padding:0 10px;min-height:42px;min-width:0;
+  border:1px solid var(--line);background:var(--paper-bright);color:var(--ink);border-radius:4px;
+}
+.appearance {font-size:13px;min-height:38px;padding:0 5px;flex:none;background:var(--paper)}
+select,button {cursor:pointer}
+:focus-visible {outline:2px solid var(--sage);outline-offset:3px}
+.hero-art {padding:0;min-width:0}
+.graph-paper {transform:none;padding:clamp(12px,2vw,24px);border:1px solid var(--line)}
+.model-head,.model-controls {display:flex;align-items:center;gap:12px;justify-content:space-between}
+.model-head output {font:italic clamp(16px,1.5vw,22px) Georgia,serif;color:var(--orange)}
+.model-controls {font:14px var(--sans);border-top:1px solid var(--line);padding-top:8px}
+.model-controls input {flex:1;min-width:50px;height:36px;accent-color:var(--orange);cursor:ew-resize}
+.model-controls small {color:var(--muted)}
+.graph-paper svg {touch-action:pan-y pinch-zoom;cursor:ew-resize;user-select:none}
+.samples {fill:var(--sage)}
+.curve {stroke:var(--orange);stroke-width:4;fill:none}
+.filters {display:grid;grid-template-columns:1.4fr 1fr .7fr .75fr auto;gap:10px;margin-bottom:22px}
+.filters output {grid-column:1/-1;color:var(--muted);font-size:14px}
+.filters button:hover,.matches a {color:var(--orange)}
+.matches>div {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.7}
+.matches a {padding:9px 0}
+.resources-page [hidden] {display:none!important}
+.hero-intro,.practice-copy p,.template-copy>p:last-child,.join-section p:not(.eyebrow),.section p:not(.eyebrow) {font-size:clamp(15px,1.15vw,18px);line-height:1.9}
+.site-footer {font:12px/1.65 var(--sans);overflow-wrap:anywhere}
+.archive-footnote,.year-card .download-button,.year-card .resource-detail>p:last-child,.download-link,.mobile-menu nav a {font-size:14px}
+@media(max-width:850px){
+  .filters {grid-template-columns:1fr 1fr}
+  .filters input {grid-column:1/-1;font-size:16px}
+  .filters select {font-size:16px}
+  .site-header {padding-inline:4vw;gap:6px}
+  .mobile-menu {order:5}
+  .appearance {margin-left:auto}
+  .nav-join {margin:0}
+  .brand-copy small {display:none}
+  .site-footer {grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:560px){
+  .nav-join {display:none}
+  .brand {gap:6px}
+  .brand-copy strong {font-size:14px}
+  .motion-toggle {padding:6px;min-height:38px}
+  .model-head,.model-controls {gap:6px}
+  .model-controls small {font-size:11px}
+  .graph-paper select {padding-inline:4px}
+  .hero-actions {flex-wrap:wrap}
+}
+@media(max-width:380px){
+  .motion-toggle>span,.model-controls small {display:none}
+  .brand-copy strong {font-size:12px}
+  .brand-mark {width:26px;height:26px}
+}
+@keyframes trace {from {stroke-dashoffset:1}to {stroke-dashoffset:0}}
+@keyframes enter {from {opacity:0}to {opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+  .curve {stroke-dasharray:1;animation:trace 1.15s ease-out}
+  .samples {animation:enter .55s ease-out}
+  main {animation:enter .24s ease-out}
+  @view-transition {navigation:auto}
+  ::view-transition-group(root) {animation-duration:.25s}
+  html:active-view-transition main {animation:none}
+}
+
+[data-theme=dark] .practice-section .light-link {color:var(--ink)}
+.resources-page .download-link:not(.download-pending),.resources-page .download-button {
+  background:#a74c24;color:white;
+}
+[data-theme=dark] .resources-page .download-link:not(.download-pending),
+[data-theme=dark] .resources-page .download-button {background:var(--orange);color:var(--paper)}
+.resources-page .download-link span,.resources-page .download-link b {color:inherit}
+.resources-page .download-link:hover,.resources-page .download-button:hover {filter:brightness(.93)}
+@media(max-width:560px){
+  .resources-page .resource-tools .template-feature {grid-template-columns:minmax(0,1fr);gap:12px}
+  .resources-page .resource-tools .template-downloads {grid-column:1}
+  .resources-page .resource-tools .template-label {display:flex;align-items:baseline;gap:12px}
+  .resources-page .resource-tools .template-label span {margin-bottom:0}
+}
+
+/* Introductory modelling exercise */
+.first-lab {max-width:var(--page);margin:auto;padding:clamp(48px,7vw,96px) 6vw;display:grid;grid-template-columns:1fr 1.1fr;gap:32px 6vw;align-items:center;border-top:1px solid var(--line)}
+.first-lab h2 {font:400 clamp(32px,3.8vw,58px)/1.35 var(--art);margin:16px 0}
+.first-lab em,.plot output,.study-links a:hover,.plot summary,.contest-links a {color:var(--orange);font-style:normal}
+.first-lab p:not(.eyebrow),.contest-links {font:15px/1.9 var(--sans)}
+.first-lab small,.contest-links small {color:var(--muted);font:13px/1.75 var(--sans)}
+.plot {background:var(--paper-bright);border:1px solid var(--line);padding:clamp(16px,2.4vw,34px);min-width:0}
+.plot-title,.plot label,.study-links {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.plot output {font:500 clamp(24px,2.4vw,36px) Georgia,var(--serif);font-variant-numeric:tabular-nums}
+.fields {display:grid;grid-template-columns:repeat(10,1fr);gap:4px;height:84px;margin:24px 0 14px}
+.crop-a,.excess {background:var(--orange)}
+.excess {background-image:repeating-linear-gradient(135deg,transparent 0 6px,var(--paper-bright) 6px 8px)}
+.crop-b {background:var(--sage)}
+.plot label {font-size:15px}
+.plot input {width:100%;height:42px;accent-color:var(--orange);margin:0;cursor:ew-resize}
+.plot #explain {margin:0 0 12px;color:var(--muted)}
+.plot summary {border-top:1px solid var(--line);padding-top:15px;cursor:pointer}
+.plot button {background:var(--ink);color:var(--paper);border:0;padding:13px 18px}
+.study-links {grid-column:1/-1;border-block:1px solid var(--line);padding:10px 0}
+.study-links a,.contest-links a {padding:12px 0;display:inline-block;font-size:15px;text-underline-offset:5px}
+.contest-links {margin-bottom:32px;border-bottom:1px solid var(--line)}
+.contest-links a {margin-right:24px}
+.contest-links small {display:block;margin-bottom:16px}
+.join-card {overflow-wrap:anywhere}
+.join-card .consult {display:block;font:14px/1.8 var(--sans);margin:12px 0}
+@media(max-width:850px){
+  .first-lab {grid-template-columns:minmax(0,1fr);gap:24px}
+  .study-links {align-items:flex-start;flex-direction:column;gap:0}
+  .fields {height:64px}
+}
